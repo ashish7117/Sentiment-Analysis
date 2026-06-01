@@ -87,3 +87,4 @@ Command Line Interface (CLI) - Can be implemented in GUI or Web-based interfaces
 ## Additional Information
 
 - Sentiment Analysis Model: [Transformers documentation](https://huggingface.co/distilbert-base-uncased-finetuned-sst-2-english)
+# Sentiment-Analysis
